@@ -1,0 +1,239 @@
+@charset "UTF-8";
+
+:root {
+    --cor6:#ff287e41;
+    --cor0:#57b9e6;
+    --cor1:#2181c7;
+    --cor2:#0e51a1;
+    --cor3:#072b6a;
+    --cor4:#162a3d;
+    --cor5:#041636;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Garante que paddings não quebrem as larguras */
+}
+
+body {
+    background-color: var(--cor0);
+    color: white;
+    max-width: 1000px;
+    min-width: 319px;
+    
+    margin: 0 auto;
+     
+    overflow-x: hidden; /* ADICIONE ISSO: Evita barra de rolagem para os lados */
+}
+
+header {
+  position: relative; /* Base para o sistema de camadas */
+  width: 100vw;
+  min-height: 350px;
+
+  margin-left: calc(-50vw + 50%);
+  margin-right: calc(-50vw + 50%);
+  overflow: hidden;
+}
+
+header > img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;  /* Ocupa toda a largura do header */
+  height: 100%; /* Ocupa toda a altura do header */
+  object-fit: cover; /* O SEGREDO: corta e ajusta a imagem sem distorcer */
+  object-position: center; /* Mantém o meio da imagem sempre visível */
+  opacity: 0.8; /* Controla a transparência APENAS da imagem */
+  z-index: 1;
+  }
+
+header > h1 {
+    text-shadow: -5px 2px 3px  rgba(0, 0, 0, 0.726);
+    font-size:  clamp(28px, 5vw, 60px);
+    opacity: 0.7;
+    /* CORREÇÃO: No celular o texto terá 22px, no computador chegará a 35px */
+     
+    text-align: center;
+    color: black;
+    position: relative; /* Garante que o texto apareça sobre a imagem background */
+    z-index: 2;
+    padding: 10px 10px; 
+}
+
+nav {
+    text-align: center;
+    color: black;
+    /*SEGREDO: Força o texto e o menu a ficarem na camada da frente */
+    position: relative;
+    z-index: 2;
+    padding: 60px ;
+ }
+
+ nav > a {
+    color: #eaf735;
+    text-decoration: none;
+    display: inline-block;
+    background-color: #57b9e64f;
+    font-size: 20px;
+    border-radius: 10px;
+    margin: 10px 5px;
+    padding: 15px 10px;
+    font-weight: bold;
+ }
+
+ h3 {
+    text-align: center;
+    display: block;
+    font-size: 25px;
+    margin-bottom: 15px;
+    padding-top: 15px;
+    
+ }
+#certificados {
+    border-radius: 8px;
+    margin-left: -15px;
+    margin-right: -15px;
+    box-shadow: 2px 2px 16px 1px rgba(0, 0, 0, 0.623);
+    
+    /* Garante que o conteúdo de dentro da div não cole na borda */
+    
+
+    background-color: #57b9e6;
+    background-image: linear-gradient(to right, var(--cor0), var(--cor2), transparent);
+    text-align: center;
+    
+    
+}
+ 
+ul > li > strong {
+    color: #039e10;
+}
+
+div > ul > li {
+    padding-bottom: 15px;
+    font-size: 1.1em;
+    
+    
+}
+div > ul {
+    list-style-type: none;
+    columns: 2;
+    display: inline-block;
+    
+
+}
+
+main {
+    background-image: linear-gradient(to bottom, var(--cor6), var(--cor5));
+    
+    padding: 20px clamp(10px, 3vw, 30px); 
+    box-shadow: 0px 0px 30px 5px rgba(0, 0, 0, 0.473);
+    background-color: var(--cor1);
+     /* O SEGREDO PARA AUMENTAR LATERAIS: */
+    margin-left: 0;  /* Puxa para a esquerda anulando o padding do body */
+    margin-right: 0; /* Puxa para a direita anulando o padding do body */
+    margin-top: 0px;
+    margin-bottom: 20px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+main p {
+    margin: 15px 5px;
+    text-align: justify;
+    text-indent: 30px;
+    line-height: 1.5em;
+    font-size: 1.1em;
+}
+
+section > h2 {
+    margin-bottom: 20px;
+}
+
+#areas {
+    background-image: linear-gradient(to right, var(--cor0), transparent);
+    color: rgb(4, 26, 146);
+}
+
+header > p{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    opacity: 0.7;
+    /* CORREÇÃO: No celular o texto terá 22px, no computador chegará a 35px */
+     
+    text-align: center;
+    color: black;
+    position: relative; /* Garante que o texto apareça sobre a imagem background */
+    z-index: 2;
+    padding: 10px 10px; 
+    font-size: clamp(22px, 4vw, 30px);
+}
+
+ nav > a:hover {
+    background-color: var(--cor3);
+    color: whitesmoke;
+    transition-duration: 0.5s;
+ }
+
+aside strong {
+    background-color: #efc3edef;
+    color: black;
+}
+
+aside p {
+    font-size: 1.3em;
+    text-indent: 0px;
+}
+
+img {
+    width: 30%;
+    max-width: 100%;
+    height: auto;
+}
+
+h2 {
+    color: rgb(248, 220, 177);
+    font-size: 32px;
+}
+
+ul a {
+    display: block;
+    text-decoration: none;
+    color: #7af5da;
+}
+
+ul a:hover {
+    text-decoration: underline;
+    color: #c0c404;
+}
+
+#lista {
+    margin: 0 0 50px;
+    list-style-type: none;
+}
+
+h3 {
+    color: antiquewhite;
+}
+
+iframe {
+    max-width: 100%;
+    max-height: auto;
+}
+
+footer {
+    background-color: rgb(3, 16, 41);
+     /* O SEGREDO PARA PREENCHER A TELA IGUAL AO HEADER: */
+    width: 100vw;               /* Força a largura total da tela */
+    position: relative;
+    left: 50%;                  /* Move para o centro */
+    right: 50%;
+   
+    /* RECOMENDADO: Adicione um espaçamento interno para os textos não colarem nas bordas */
+    padding: 20px 0; 
+    text-align: center;
+    transform: translateX(-50%);
+    color: rgb(248, 6, 175);
+    font-size: 1.1em;
+}

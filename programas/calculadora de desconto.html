@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <!--<meta charset="UTF-8">: Define a codificação de caracteres para suportar acentos e símbolos.-->
+    <meta charset="UTF-8">
+    <title>Calculadora de Desconto</title>
+    <style>
+        /* Estilo básico para ficar apresentável */
+        body { font-family: sans-serif; padding: 20px; line-height: 1.6; }
+        /*display: block: Faz cada campo ocupar uma linha própria.*/
+        input { margin-bottom: 10px; padding: 8px; display: block; width: 200px; }
+        /*cursor: pointer: Transforma a seta do rato numa "mãozinha".*/
+        button { padding: 10px 20px; cursor: pointer; background-color: #28a745; color: white; border: none; border-radius: 5px; }
+        /*#resultado { ... }: Estiliza especificamente o elemento com o ID "resultado".*/
+        #resultado { margin-top: 15px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h2>Calculadora de Desconto</h2>
+
+    <label for="preco">Preço do Produto (R$):</label>
+    <!--placeholder: Texto cinzento que desaparece quando o utilizador começa a digitar.-->
+    <input type="text" id="preco" placeholder="Ex: 149.90">
+
+    <label for="desconto">Percentagem de Desconto (%):</label>
+    <input type="text" id="desconto" placeholder="Ex: 15">
+    <!--<button onclick="calcular()">: Um botão que dispara a função JavaScript calcular() quando é clicado.-->
+    <button onclick="calcular()">Calcular e Gerar Alerta</button>
+
+    <!--<div id="resultado"></div>: Um contentor vazio onde o JavaScript irá escrever mensagens de sucesso ou erro.
+ Onde a mensagem de status vai aparecer na página -->
+    <div id="resultado"></div>
+<!---->
+<!--A tag <script> é um contentor ou ponte. Ela serve para dizer ao navegador: "Para de ler o HTML por um momento e executa este código de programação." 
+Para que serve: É onde inseres o código JavaScript diretamente no ficheiro HTML ou onde indicas o caminho para um ficheiro externo (ex: src="logica.js"). -->
+<script src="dasafjavascript.js"></script>
+</body>
+</html>
