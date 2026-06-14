@@ -30,6 +30,8 @@ body {
 }
 
 header {
+    background-position: center center;
+  background-image: url(imagens/nova.png);
   position: relative; /* Base para o sistema de camadas */
   width: 100vw;
   min-height: 350px;
@@ -39,17 +41,6 @@ header {
   overflow: hidden;
 }
 
-header > img {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;  /* Ocupa toda a largura do header */
-  height: 100%; /* Ocupa toda a altura do header */
-  object-fit: cover; /* O SEGREDO: corta e ajusta a imagem sem distorcer */
-  object-position: center; /* Mantém o meio da imagem sempre visível */
-  opacity: 0.8; /* Controla a transparência APENAS da imagem */
-  z-index: 1;
-  }
 
 header > h1 {
     text-shadow: -5px 2px 3px  rgba(0, 0, 0, 0.726);
